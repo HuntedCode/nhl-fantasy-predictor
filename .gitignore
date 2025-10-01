@@ -1,0 +1,4 @@
+/venv/
+*.bat
+/training-data/
+*.db
